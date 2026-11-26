@@ -16,8 +16,6 @@ export const MAP_POOLS: Record<string, string[]> = {
     'de_dust2_wingman',
     'de_mirage_wingman',
     'de_anubis_wingman',
-    'de_train_wingman',
-    'de_overpass',
   ],
   '1x1': [],
 }
